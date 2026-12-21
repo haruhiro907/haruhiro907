@@ -17,6 +17,7 @@ I'm passionate about AI, data science, and software development, and I like buil
 
 | Project | Description | Stack | Status |
 | --- | --- | --- | --- |
+| **[ドパガキ門番](https://github.com/haruhiro907/dopagaki-monban)** | SNSを開く瞬間にそのSNSそっくりの画面でクイズを出す学習アプリ — [デモ](https://dopagaki-monban.pages.dev/home) · [発表スライド](https://speakerdeck.com/haruhiro907/monban-happyou-suraido-wakaba) | HTML · CSS · JavaScript · Cloudflare Pages | 🏆 技育CAMPハッカソン Vol.7 決勝でサポーターズ賞受賞（チーム「わかば」） |
 | **[Quiet Camera](https://github.com/haruhiro907/quietcamera)** | An iPhone-style camera app for my Android phone (OPPO Reno7 A) — designed and built in 2 days together with an AI agent | Kotlin · Jetpack Compose · CameraX | ✅ Released (v1.1) |
 | **[TASUKU](https://ktaisei.github.io/official)** | Evacuation & mutual-support app built for DevFest 2026 with team たね — built together with [@KTaisei](https://github.com/KTaisei), thank you! | React · TypeScript · FastAPI · Firebase | 🏆 Submitted |
 | **[Memoria](https://github.com/haruhiro907/memoria)** | A photo-based reminiscence web app for a person with dementia and their family — one shared screen for both, no AI by design; photos linked to people and events to trace a life | Next.js · TypeScript · Firebase | 🚧 In development (public dev log) |
