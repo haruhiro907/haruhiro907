@@ -87,7 +87,7 @@ I'm passionate about AI, data science, and software development, and I like buil
 ## 📫 Contact
 
 - GitHub: [@haruhiro907](https://github.com/haruhiro907)
-- X: [@haru16429698946](https://x.com/haru16429698946)
+- X: [@haruhiro0_0](https://x.com/haruhiro0_0)
 - Qiita: [@haruhiro907](https://qiita.com/haruhiro907)
 - YouTube: Personal development videos ([latest video](https://youtu.be/hUqe6qkpblU))
 
